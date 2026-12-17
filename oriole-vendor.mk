@@ -2081,8 +2081,6 @@ PRODUCT_PACKAGES += \
     libmetrics_logger \
     liboemservice \
     libpixelatoms_defs \
-    libprotobuf-cpp-full-6.33.5-absl20260526 \
-    libprotobuf-cpp-lite-6.33.5-absl20260526 \
     libril_gfeature \
     libril_sitril \
     libsensorsuez \
